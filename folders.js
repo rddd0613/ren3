@@ -24,7 +24,6 @@
     '.fds[dir=rtl] .fd-paper{padding:6px 44px 0 14px;background-image:linear-gradient(270deg,transparent 34px,#111 34px,#111 35.5px,transparent 35.5px),radial-gradient(circle,#fff 0 3.5px,#111 3.5px 4.6px,transparent 5px),repeating-linear-gradient(transparent 0 21px,rgba(17,17,17,.2) 21px 22px);background-position:0 0,calc(100% - 9px) 6px,0 2px}' +
     '.fd-paper b{display:block;font:800 14px/22px Unbounded,IBM Plex Sans Arabic,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#111}' +
     '.fd-paper{top:-6px;left:56px;cursor:pointer;transform:rotate(-1deg);transform-origin:bottom center}.fd-paper:focus-visible{outline:2px dashed #111;outline-offset:3px}' +
-    '.fd-paper .dev{display:inline-block;margin:0 0 0 10px;padding:0 8px;border:1.5px solid #111;border-radius:10px;font:700 10px/16px "Space Mono",IBM Plex Sans Arabic,monospace;vertical-align:middle;letter-spacing:0}.fds[dir=rtl] .fd-paper .dev{margin:0 10px 0 0}' +
     '.fd-paper i{opacity:0;transition:opacity .4s ease .25s;display:block;font:400 10px/22px "Space Mono",IBM Plex Sans Arabic,monospace;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-style:normal;color:#111}' +
     '.fd-front{position:absolute;left:0;right:0;bottom:0;height:96px;border:2px solid #111;border-radius:6px 6px 12px 12px;display:flex;align-items:flex-start;justify-content:space-between;padding:10px 16px 0;box-sizing:border-box;background:#fff radial-gradient(#111 1px,transparent 1.3px) 0 0/11px 11px}' +
     '.fd-front span{background:#fff;border:2px solid #111;border-radius:8px;padding:3px 8px;font:700 10px "Space Mono",IBM Plex Sans Arabic,monospace}' +
@@ -402,12 +401,6 @@
       var name = a ? P[i].ar : P[i].n;
       f.querySelector('.fd-paper').setAttribute('aria-label', (a ? 'افتح ورقة ' : 'Pull out ') + name);
       f.querySelector('.fd-paper b').textContent = name;
-      if (P[i].n === 'Parkly') {
-        var dev = document.createElement('span');
-        dev.className = 'dev';
-        dev.textContent = a ? 'تحت التطوير' : 'Under development';
-        f.querySelector('.fd-paper b').appendChild(dev);
-      }
       f.querySelector('.fd-front span').textContent = name;
       if (i === 0) {
         var nameSpan = f.querySelector('.fd-front span');
