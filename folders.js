@@ -45,7 +45,7 @@
   var D = [
     ['An exploration of how satellite-derived indicators can help people understand urban change in Riyadh over time.', 'Status: Developed', 'Event: NASA Space Apps Challenge', 'Result: 1st place locally · Qualified for the global nomination'],
     ['A coffee application design project focused on a warm visual identity and an intuitive mobile experience.', 'Status: Design Project', 'Role: UI/UX design & interface exploration'],
-    ['UI/UX design, visual organization, and leading a design session.', 'Home hero · Navigation · Footer · Dark & light themes'],
+    ['UI/UX design, visual organization, and leading a design session.', 'Status: Under development', 'Home hero · Navigation · Footer · Dark & light themes'],
     ['A smart parking locator web app: save your exact parking pin, floor and notes, then walk straight back to your car.', 'Event: Namakkin AI Hackathon', 'Role: Solo, built with an AI agent (Claude, Lovable)'],
     ['A voice-controlled smart door lock: a voice recognition sensor and an Arduino send commands over UART to an ESP32, which drives a 12V electric lock through an L298N driver.', 'Voice sensor + Arduino: Elechouse V3 wired over UART', 'Arduino to ESP32: second UART link sends open/close commands', 'ESP32 + L298N: drives the 12V electric lock safely', 'Full system: all modules combined into one working lock'],
     ['UI/UX design and the motor insurance part. The rest was done by my team.', 'Home · Compare · Your details · Offers'],
