@@ -322,6 +322,7 @@
     'Splash · Home banner · New Arrivals': 'شاشة البداية · بانر الرئيسية · وصل حديثاً',
     'Status: Design Project': 'الحالة: مشروع تصميم',
     'Status: In Progress': 'الحالة: قيد التنفيذ',
+    'Status: Under development': 'الحالة: تحت التطوير',
     'Status: Developed': 'الحالة: تمت برمجته',
     'Supported by Tuwaiq Academy': 'بدعم من أكاديمية طويق',
     'Systems Analysis and Database Design Skills': 'مهارات تحليل الأنظمة وتصميم قواعد البيانات',

@@ -11234,7 +11234,8 @@ a:focus-visible,
     </p>
   </div>
   <div style="display:flex;justify-content:center;gap:18px;margin-top:40px">
-    <span class="pill s">Event: Namakkin AI Hackathon</span
+    <span class="pill s">Status: Under development</span
+    ><span class="pill s">Event: Namakkin AI Hackathon</span
     ><span class="pill s">Role: Solo — built with an AI agent</span>
   </div>
   <div class="stg" style="max-width:1100px;margin:90px auto 0;position:relative;height:790px">
@@ -27576,7 +27577,8 @@ svg[style*="position:absolute"]:not(.sp):nth-of-type(even) {
     </p>
   </div>
   <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:16px">
-    <span class="pill" style="font-size:6.5px;padding:2px 7px">Event: Namakkin AI Hackathon</span
+    <span class="pill" style="font-size:6.5px;padding:2px 7px">Status: Under development</span
+    ><span class="pill" style="font-size:6.5px;padding:2px 7px">Event: Namakkin AI Hackathon</span
     ><span class="pill" style="font-size:6.5px;padding:2px 7px"
       >Role: Solo — built with an AI agent</span
     >
