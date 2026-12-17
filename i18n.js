@@ -290,7 +290,7 @@
     'Project type': 'نوع المشروع',
     Projects: 'المشاريع',
     Renad: 'رناد',
-    'Renad Salem': 'رناد سالم',
+    'Renad': 'رناد',
     'Role: Mobile development & UI/UX': 'الدور: تطوير تطبيقات الجوال وUI/UX',
     'Role: UI/UX design': 'الدور: تصميم UI/UX',
     'Role: UI/UX design & interface exploration': 'الدور: تصميم UI/UX واستكشاف الواجهات',

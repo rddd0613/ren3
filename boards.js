@@ -653,7 +653,7 @@ a:focus-visible,
     class="pill"
     style="position: absolute; left: 0; right: 0; margin: 0 auto; width: max-content; top: 267px; font-weight: 700"
   >
-    Renad Salem
+    Renad
   </div>
 </div>
 `
@@ -16128,7 +16128,7 @@ a:focus-visible,
                 <div style="font-size:11.5px;margin-top:2px">المسار</div>
                 <div style="font-size:13px;font-weight:700;line-height:1.3">تطوير البرمجيات</div>
                 <div style="width:78%;border-top:2px solid #111;margin:4px 0 2px"></div>
-                <div style="font-size:14px;font-weight:700">رناد سالم</div>
+                <div style="font-size:14px;font-weight:700">رناد</div>
                 <div style="font:400 10px/1 'Space Mono',monospace;letter-spacing:.12em;margin-top:auto">
                   TECHNICAL COMMUNITY · 2026
                 </div>
@@ -17527,7 +17527,7 @@ svg[style*="position:absolute"]:not(.sp):nth-of-type(even) {
       <div class="t" style="position:absolute;right:-2px;top:19px;font-size:19px;-webkit-text-stroke:.8px #111;transform:rotate(-8deg);font-weight:700;font-style:italic;line-height:1">2026</div>
     </div>
     <div style="text-align: center; margin-top: 6px; font-size: 10px">
-      <span class="pill" style="font-weight:700">Renad Salem</span>
+      <span class="pill" style="font-weight:700">Renad</span>
     </div>
     <div style="width:332px;margin:0 auto">
       <div class="w">
@@ -32233,7 +32233,7 @@ svg[style*="position:absolute"]:not(.sp):nth-of-type(even) {
                   <div style="font-size:11.5px;margin-top:2px">المسار</div>
                   <div style="font-size:13px;font-weight:700;line-height:1.3">تطوير البرمجيات</div>
                   <div style="width:78%;border-top:2px solid #111;margin:4px 0 2px"></div>
-                  <div style="font-size:14px;font-weight:700">رناد سالم</div>
+                  <div style="font-size:14px;font-weight:700">رناد</div>
                   <div style="font:400 9.5px/1 'Space Mono',monospace;letter-spacing:.12em;margin-top:auto">
                     TECHNICAL COMMUNITY · 2026
                   </div>
